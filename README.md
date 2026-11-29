@@ -1,5 +1,4 @@
-# Individual differences in L2 irony comprehension: The roles of L2 experience and cognitive abilities across irony type and input modality
-
+# Individual differences in L2 irony comprehension
 This repository contains the materials, data, and analysis code for the study above.
 
 ## Repository structure
