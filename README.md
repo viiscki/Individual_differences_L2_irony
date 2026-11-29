@@ -41,7 +41,7 @@ This repository contains the materials, data, and analysis code for the study ab
 | `agg_by_Type_zscored_test.csv` | Participant-level data aggregated by **irony type** (IC = ironic criticism, IP = ironic praise). |
 | `agg_by_Modality_zscored_test.csv` | Participant-level data aggregated by **input modality** (textual, audio, audiovisual). |
 
-In the aggregated files, ACC, RT, and the L2-related and cognitive measures are z-scored. Age is not z-scored.
+In the aggregated files, RT, L2-related, and cognitive measures are z-scored. 
 
 **Main variables**
 - **Outcomes:** `ACC` (response accuracy), `RT` (response time)
