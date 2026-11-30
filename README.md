@@ -20,15 +20,15 @@ This repository contains the materials, data, and analysis code for the study ab
 │   └── agg_by_Modality_zscored_test.csv
 └── Materials/
     ├── Irony_comprehension_task_list.docx
-    ├── Language_history_questionnaire.docx
-    └── Oxford_quick_placement_test.docx
+    └── Language_history_questionnaire.docx
+
 ```
 
 ## Materials
 
 - **Irony_comprehension_task_list.docx**: stimulus list for the irony comprehension task
 - **Language_history_questionnaire.docx**: questionnaire on L2 experience
-- **Oxford_quick_placement_test.docx**: L2 proficiency test
+- The Oxford Quick Placement Test (UCLES, 2001) is a copyrighted instrument and is therefore not included; it is published by Oxford University Press.
 
 ## Data
 
